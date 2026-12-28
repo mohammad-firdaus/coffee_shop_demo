@@ -344,6 +344,10 @@ if (isset($_SESSION['user_id'])) {
                 </div>
             </div>
 
+            <div>
+                <p>Testing 1 2 3</p>
+            </div>
+
             <button type="submit" class="btn-submit">Register</button>
         </form>
 
